@@ -1,5 +1,9 @@
 # Sfragis
 
+<a href="https://apps.apple.com/app/id6833738891"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="40"></a>
+
+Website: [meltemiapps.co.uk/sfragis](https://meltemiapps.co.uk/sfragis/)
+
 [![CI](https://github.com/meltemiapps/sfragis/actions/workflows/ci.yml/badge.svg)](https://github.com/meltemiapps/sfragis/actions/workflows/ci.yml)
 
 Sfragis (Greek *σφραγίς*, "seal") is an open-source, local-first OpenPGP key manager and encryption app for iOS, Android and Apple-silicon Macs. It has no accounts, analytics or telemetry. Published by Meltemi Apps.
